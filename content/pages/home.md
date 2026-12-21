@@ -1,7 +1,7 @@
 ---
 title: Knocklyon Badminton Club
-hero_image: /IMG_4075.jpeg
-second_image: /high-angle-people-badminton-field_23-2149733006.avif
+hero_image: /DSC02604.jpg
+second_image: /DCT03375.jpg
 second_body: ''
 hero_subtitle: 'More than forty years of competitive badminton in South Dublin — built on high standards, genuine camaraderie, and a love of the game.'
 ---
