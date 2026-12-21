@@ -1,7 +1,7 @@
 ---
 title: About Us
-hero_image: /DCT03375.jpg
-second_image: /DCT03160.jpg
+hero_image: /DCT03160.jpg
+second_image: /DCT03375.jpg
 second_body: ''
 hero_subtitle: 'Over forty years of competitive badminton in South Dublin. High standards, a tight group, and a real love of the game.'
 ---
